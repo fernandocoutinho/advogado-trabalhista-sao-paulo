@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Escritório especializado em Direito Trabalhista e Previdenciário em São Paulo. Atuamos em rescisões, assédio, horas extras, acidentes de trabalho e benefícios previdenciários.">
+    <title>Advogado Trabalhista em São Paulo | Especialista em Direito do Trabalho</title>
+    <style>
+        /* Reset e estilos básicos */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header */
+        header {
+            background-color: #1a3a5f;
+            color: white;
+            padding: 1rem 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 1.5rem;
+        }
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        nav ul li a:hover {
+            color: #e0e0e0;
+        }
+        
+        .mobile-menu {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(26, 58, 95, 0.8), rgba(26, 58, 95, 0.9)), url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" fill="%231a3a5f"/></svg>');
+            background-size: cover;
+            color: white;
+            padding: 4rem 0;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background-color: #e63946;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        
+        .cta-button:hover {
+            background-color: #c1121f;
+        }
+        
+        /* Content Sections */
+        section {
+            padding: 3rem 0;
+        }
+        
+        h2 {
+            color: #1a3a5f;
+            margin-bottom: 1.5rem;
+            font-size: 2rem;
+        }
+        
+        h3 {
+            color: #1a3a5f;
+            margin: 1.5rem 0 1rem;
+            font-size: 1.5rem;
+        }
+        
+        p {
+            margin-bottom: 1rem;
+        }
+        
+        .content-block {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            margin-bottom: 2rem;
+        }
+        
+        ul {
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        li {
+            margin-bottom: 0.5rem;
+        }
+        
+        /* FAQ Section */
+        .faq-item {
+            margin-bottom: 2rem;
+            border-bottom: 1px solid #e0e0e0;
+            padding-bottom: 2rem;
+        }
+        
+        .faq-question {
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+            color: #1a3a5f;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: #1a3a5f;
+            color: white;
+            padding: 3rem 0;
+            text-align: center;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
+        }
+        
+        .footer-links a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+        
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+        
+        /* Responsividade */
+        @media (max-width: 768px) {
+            .mobile-menu {
+                display: block;
+            }
+            
+            nav ul {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 60px;
+                left: 0;
+                width: 100%;
+                background-color: #1a3a5f;
+                padding: 1rem 0;
+            }
+            
+            nav ul.show {
+                display: flex;
+            }
+            
+            nav ul li {
+                margin: 0;
+                text-align: center;
+                padding: 0.5rem 0;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="logo">Advocacia Trabalhista</div>
+            <div class="mobile-menu">☰</div>
+            <nav>
+                <ul>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#trabalhista">Direito Trabalhista</a></li>
+                    <li><a href="#previdenciario">Direito Previdenciário</a></li>
+                    <li><a href="#faq">Perguntas Frequentes</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Advogado Trabalhista em São Paulo</h1>
+            <p>Especialista em Direito do Trabalho e Previdenciário com ampla experiência na defesa dos direitos dos trabalhadores e na assessoria jurídica para questões trabalhistas e previdenciárias.</p>
+            <a href="#contato" class="cta-button">Agende uma Consulta</a>
+        </div>
+    </section>
+
+    <main class="container">
+        <section id="servicos">
+            <h2>Serviços de Advocacia Trabalhista e Previdenciária</h2>
+            
+            <div class="content-block">
+                <h3>Atuação Especializada em Direito Trabalhista</h3>
+                <p>O direito trabalhista é uma área complexa que exige conhecimento técnico especializado para garantir a proteção adequada dos direitos do trabalhador. Um <a href="https://advogadotrabalhistabr.app.br/" target="_blank">Advogado Trabalhista em São Paulo</a> atua em diversas frentes para assegurar que os empregados recebam o que lhes é de direito conforme a legislação brasileira.</p>
+                
+                <p>Com a crescente complexidade das relações de trabalho, contar com um profissional especializado tornou-se fundamental. Se você busca orientação jurídica na região de <a href="https://advogadotrabalhistabr.app.br/advogado-trabalhista-em-campinas-sp/" target="_blank">Campinas SP</a> ou em outras localidades, é importante encontrar um advogado com experiência comprovada na área trabalhista.</p>
+                
+                <h3>Principais Serviços Trabalhistas</h3>
+                <ul>
+                    <li><strong>Rescisão Indireta:</strong> Quando o empregado é forçado a rescindir o contrato devido a descumprimento grave por parte do empregador.</li>
+                    <li><strong>Reclamação Trabalhista:</strong> Ação judicial para reivindicar direitos trabalhistas não pagos ou violados.</li>
+                    <li><strong>Horas Extras:</strong> Cálculo e cobrança de horas trabalhadas além da jornada contratual.</li>
+                    <li><strong>Adicionais de Insalubridade e Periculosidade:</strong> Direitos relativos a trabalhos em condições prejudiciais à saúde ou perigosas.</li>
+                    <li><strong>Assédio Moral e Sexual:</strong> Defesa em casos de constrangimento, humilhação ou assédio no ambiente de trabalho.</li>
+                    <li><strong>Equiparação Salarial:</strong> Busca por igualdade de remuneração para funções idênticas.</li>
+                    <li><strong>Estabilidade:</strong> Defesa do direito à manutenção do emprego em situações específicas.</li>
+                    <li><strong>Doenças Ocupacionais:</strong> Atuação em casos de doenças adquiridas em decorrência do trabalho.</li>
+                </ul>
+                
+                <p>Os profissionais que atuam como <a href="https://advogadotrabalhistabr.app.br/advogado-trabalhista-no-abc-sp/" target="_blank">Advogado Trabalhista no ABC - SP</a> estão preparados para lidar com as particularidades regionais do mercado de trabalho, oferecendo atendimento personalizado para cada caso.</p>
+            </div>
+            
+            <div class="content-block">
+                <h3>Atuação em Direito Previdenciário</h3>
+                <p>O direito previdenciário é fundamental para garantir a segurança social dos trabalhadores, assegurando benefícios como aposentadoria, auxílio-doença, salário-maternidade e pensão por morte. Um advogado especializado nesta área é essencial para orientar sobre os requisitos, prazos e documentação necessária para cada benefício.</p>
+                
+                <p>Muitos trabalhadores enfrentam dificuldades para acessar seus direitos previdenciários devido à complexidade da legislação e às constantes mudanças nas regras. Por isso, contar com assessoria jurídica especializada é crucial para garantir que você receba todos os benefícios aos quais tem direito.</p>
+                
+                <h3>Principais Serviços Previdenciários</h3>
+                <ul>
+                    <li><strong>Aposentadorias:</strong> Por idade, tempo de contribuição, invalidez, especial ou rural.</li>
+                    <li><strong>Auxílio-Doença:</strong> Para trabalhadores temporariamente incapacitados.</li>
+                    <li><strong>Salário-Maternidade:</strong> Para mães biológicas, adotivas ou que obtiveram guarda judicial.</li>
+                    <li><strong>Pensão por Morte:</strong> Para dependentes de segurados falecidos.</li>
+                    <li><strong>LOAS (Benefício de Prestação Continuada):</strong> Para idosos e pessoas com deficiência em situação de vulnerabilidade.</li>
+                    <li><strong>Revisão de Benefícios:</strong> Para corrigir valores ou condições de benefícios já concedidos.</li>
+                    <li><strong>Recursos Administrativos:</strong> Contra decisões desfavoráveis do INSS.</li>
+                    <li><strong>Planejamento Previdenciário:</strong> Orientação para maximizar os benefícios na aposentadoria.</li>
+                </ul>
+                
+                <p>Assim como os profissionais que atuam como <a href="https://advogadotrabalhistabr.app.br/advogado-trabalhista-na-zona-leste-sp/" target="_blank">Advogado Trabalhista na Zona Leste SP</a>, os especialistas em direito previdenciário devem conhecer profundamente a legislação e as particularidades de cada região para oferecer o melhor atendimento aos seus clientes.</p>
+            </div>
+        </section>
+        
+        <section id="trabalhista">
+            <h2>Direito Trabalhista em Detalhe</h2>
+            
+            <div class="content-block">
+                <h3>Rescisão do Contrato de Trabalho</h3>
+                <p>A rescisão do contrato de trabalho é um momento delicado para qualquer trabalhador, que precisa estar ciente de todos os seus direitos. Existem diferentes tipos de rescisão, cada uma com características e consequências específicas:</p>
+                
+                <p><strong>Demissão sem justa causa:</strong> Quando o empregador rescinde o contrato sem motivo específico. Neste caso, o trabalhador tem direito a aviso-prévio, 13º salário proporcional, férias proporcionais com 1/3 constitucional, multa de 40% do FGTS e saque do FGTS.</p>
+                
+                <p><strong>Demissão por justa causa:</strong> Quando o empregador rescinde o contrato por falta grave cometida pelo empregado. Neste caso, o trabalhador perde alguns direitos, como aviso-prévio, multa de 40% do FGTS e saque do FGTS.</p>
+                
+                <p><strong>Pedido de demissão:</strong> Quando o próprio trabalhador solicita o desligamento. Neste caso, ele tem direito a 13º salário proporcional, férias proporcionais com 1/3, mas não recebe aviso-prévio, multa de 40% do FGTS e nem pode sacar o FGTS.</p>
+                
+                <p><strong>Rescisão indireta:</strong> Quando o trabalhador rescinde o contrato por justa causa atribuída ao empregador, como atrasos salariais repetidos, más condições de trabalho, entre outros. Neste caso, o trabalhador tem os mesmos direitos da demissão sem justa causa.</p>
+                
+                <p>Os profissionais que atuam como <a href="https://advogadotrabalhistabr.app.br/advogado-trabalhista-em-indaiatuba-sp/" target="_blank">Advogado Trabalhista em Indaiatuba</a> estão preparados para orientar sobre qual tipo de rescisão se aplica a cada caso e quais os direitos específicos envolvidos.</p>
+            </div>
+            
+            <div class="content-block">
+                <h3>Horas Extras e Adicionais</h3>
+                <p>As horas extras são um dos direitos trabalhistas mais violados no Brasil. De acordo com a CLT, a jornada normal de trabalho não pode exceder 8 horas diárias e 44 horas semanais. Qualquer trabalho realizado além desse limite deve ser remunerado como hora extra, com acréscimo de no mínimo 50% sobre o valor da hora normal.</p>
+                
+                <p>Além das horas extras, existem os adicionais de insalubridade e periculosidade, que são devidos quando o trabalhador exerce suas atividades em condições prejudiciais à saúde ou perigosas. O adicional de insalubridade varia de 10% a 40% do salário mínimo, dependendo do grau de exposição, enquanto o adicional de periculosidade é de 30% sobre o salário base.</p>
+                
+                <p>Os profissionais que atuam como <a href="https://advogadotrabalhistabr.app.br/advogado-trabalhista-em-suzano-sp/" target="_blank">Advogado Trabalhista em Suzano SP</a> estão preparados para calcular corretamente os valores devidos e buscar judicialmente o pagamento desses direitos quando não são pagos espontaneamente pelo empregador.</p>
+            </div>
+            
+            <div class="content-block">
+                <h3>Assédio Moral e Sexual no Trabalho</h3>
+                <p>O assédio moral no ambiente de trabalho consiste em expor o trabalhador a situações humilhantes e constrangedoras, repetitivas e prolongadas durante a jornada de trabalho e no exercício de suas funções. Já o assédio sexual caracteriza-se por investidas de natureza sexual, com ameaças veladas ou explícitas de prejuízos profissionais caso a vítima não aceite as investidas.</p>
+                
+                <p>Ambas as formas de assédio são graves violações aos direitos do trabalhador e podem gerar direito a indenização por danos morais e materiais. É fundamental que a vítima busque orientação jurídica especializada para tomar as medidas cabíveis, que podem incluir desde a notificação extrajudicial ao empregador até a propositura de ação judicial.</p>
+                
+                <p>Os profissionais que atuam como <a href="https://advogadotrabalhistabr.app.br/advogado-trabalhista-em-ferraz-de-vasconcelos-sp/" target="_blank">Advogado Trabalhista em Ferraz de Vasconcelos</a> estão preparados para orientar as vítimas de assédio sobre como documentar as situações e buscar a proteção de seus direitos.</p>
+            </div>
+            
+            <div class="content-block">
+                <h3>Acidente de Trabalho e Doenças Ocupacionais</h3>
+                <p>O acidente de trabalho é aquele que ocorre pelo exercício do trabalho a serviço da empresa, provocando lesão corporal ou perturbação funcional que cause a morte, perda ou redução da capacidade para o trabalho. Já as doenças ocupacionais são aquelas adquiridas ou desencadeadas em função de condições especiais em que o trabalho é realizado.</p>
+                
+                <p>Em ambos os casos, o trabalhador tem direito a estabilidade provisória de 12 meses após o retorno ao trabalho, além de benefícios previdenciários como auxílio-doença acidentário e aposentadoria por invalidez, quando for o caso. Além disso, pode haver direito a indenização por danos morais e materiais, especialmente se ficar comprovada negligência por parte do empregador.</p>
+                
+                <p>Os profissionais que atuam como <a href="https://advogadotrabalhistabr.app.br/advogado-trabalhista-em-itaquaquecetuba-sp/" target="_blank">Advogado Trabalhista em Itaquaquecetuba</a> estão preparados para orientar sobre os direitos decorrentes de acidentes de trabalho e doenças ocupacionais, incluindo a busca por indenizações quando cabíveis.</p>
+            </div>
+            
+            <div class="content-block">
+                <h3>FGTS e Direitos Conexos</h3>
+                <p>O Fundo de Garantia do Tempo de Serviço (FGTS) é uma poupança aberta pela empresa em nome do trabalhador que funciona como uma garantia para protegê-lo em caso de demissão sem justa causa. O empregador deve depositar mensalmente em conta vinculada ao contrato de trabalho o valor correspondente a 8% do salário do funcionário.</p>
+                
+                <p>Além do saque em caso de demissão sem justa causa, o FGTS pode ser sacado em outras situações, como aposentadoria, compra da casa própria, doenças graves, entre outras. É importante verificar regularmente se os depósitos estão sendo feitos corretamente, pois a não realização dos depósitos caracteriza violação de direito trabalhista.</p>
+                
+                <p>Em casos de <a href="https://advocaciaschettini.com.br/fgts-nao-depositado-direitos-trabalhador/" target="_blank">FGTS Não Depositado</a>, o trabalhador tem direito a buscar judicialmente a correção dos valores, além de indenização por danos morais em alguns casos. Os profissionais especializados estão preparados para orientar sobre os procedimentos necessários para regularizar a situação.</p>
+            </div>
+        </section>
+        
+        <section id="previdenciario">
+            <h2>Direito Previdenciário em Detalhe</h2>
+            
+            <div class="content-block">
+                <h3>Aposentadorias</h3>
+                <p>O sistema previdenciário brasileiro passou por significativas mudanças nos últimos anos, com a reforma da previdência em 2019. Atualmente, existem diferentes modalidades de aposentadoria, cada uma com requisitos específicos:</p>
+                
+                <p><strong>Aposentadoria por Idade:</strong> Requer 65 anos para homens e 62 anos para mulheres, além de no mínimo 15 anos de contribuição.</p>
+                
+                <p><strong>Aposentadoria por Tempo de Contribuição:</strong> Exige 35 anos de contribuição para homens e 30 anos para mulheres, com idade mínima de 60 anos para homens e 57 anos para mulheres (regra de transição).</p>
+                
+                <p><strong>Aposentadoria por Invalidez:</strong> Destina-se a segurados incapacitados permanentemente para o trabalho, desde que a incapacidade não seja decorrente de doença preexistente ao ingresso no sistema.</p>
+                
+                <p><strong>Aposentadoria Especial:</strong> Para trabalhadores que exercem atividades em condições prejudiciais à saúde ou integridade física, com redução no tempo de contribuição conforme o grau de insalubridade.</p>
+                
+                <p><strong>Aposentadoria Rural:</strong> Para trabalhadores rurais, com requisitos diferenciados de idade e tempo de contribuição.</p>
+                
+                <p>Os profissionais especializados em direito previdenciário estão preparados para analisar cada caso específico e indicar a melhor modalidade de aposentadoria, considerando as particularidades de cada trabalhador.</p>
+            </div>
+            
+            <div class="content-block">
+                <h3>Auxílio-Doença e Outros Benefícios</h3>
+                <p>O auxílio-doença é um benefício previdenciário concedido ao segurado que ficar incapacitado para o trabalho por mais de 15 dias consecutivos. Para ter direito, é necessário cumprir carência de 12 meses de contribuição (com algumas exceções) e passar por perícia médica do INSS que comprove a incapacidade.</p>
+                
+                <p>Outros benefícios previdenciários importantes incluem:</p>
+                
+                <p><strong>Salário-Maternidade:</strong> Concedido às seguradas gestantes, adotantes ou que obtiveram guarda judicial para fins de adoção. O benefício tem duração de 120 dias para mães biológicas e pode variar nos demais casos.</p>
+                
+                <p><strong>Auxílio-Acidente:</strong> Benefício indenizatório pago ao segurado que sofreu acidente de qualquer natureza resultando em sequela permanente que reduza sua capacidade para o trabalho.</p>
+                
+                <p><strong>Pensão por Morte:</strong> Concedida aos dependentes do segurado falecido, desde que preenchidos os requisitos legais, como qualidade de dependente e carência.</p>
+                
+                <p><strong>LOAS (Benefício de Prestação Continuada):</strong> Destinado a idosos com 65 anos ou mais e pessoas com deficiência de qualquer idade que comprovem não possuir meios de prover a própria manutenção nem tê-la provida por sua família.</p>
+                
+                <p>Os profissionais especializados em direito previdenciário estão preparados para orientar sobre os requisitos de cada benefício e auxiliar no processo de requerimento junto ao INSS.</p>
+            </div>
+            
+            <div class="content-block">
+                <h3>Planejamento Previdenciário</h3>
+                <p>O planejamento previdenciário consiste na análise detalhada da situação do segurado para identificar a melhor estratégia de aposentadoria, considerando fatores como tempo de contribuição, idade, atividade exercida, entre outros. Com as mudanças trazidas pela reforma da previdência, o planejamento tornou-se ainda mais importante.</p>
+                
+                <p>Um bom planejamento previdenciário pode resultar em benefícios mais vantajosos, antecipação da aposentadoria em alguns casos ou mesmo a identificação de direitos que o segurado nem sabia que possuía. Por isso, é recomendável buscar orientação especializada alguns anos antes do momento esperado para a aposentadoria.</p>
+                
+                <p>Os profissionais especializados em direito previdenciário estão preparados para realizar esse planejamento, considerando as particularidades de cada caso e as constantes mudanças na legislação previdenciária.</p>
+            </div>
+        </section>
+        
+        <section id="faq">
+            <h2>Perguntas Frequentes - FAQ</h2>
+            
+            <div class="faq-item">
+                <div class="faq-question">1. Quais são os prazos para entrar com uma ação trabalhista após a demissão?</div>
+                <div class="faq-answer">
+                    <p>O prazo para ingressar com uma ação trabalhista após a demissão é de 2 anos, contados da data da rescisão do contrato de trabalho. Este prazo está estabelecido no artigo 7º, XXIX, da Constituição Federal e no artigo 11 da CLT. É fundamental ressaltar que, uma vez ultrapassado esse prazo, o direito de buscar judicialmente as verbas rescisórias e outros direitos trabalhistas prescreve, ou seja, extingue-se. Por isso, é importante procurar orientação jurídica especializada o mais breve possível após o desligamento.</p>
+                    
+                    <p>Vale destacar que existem situações específicas que podem alterar esse prazo, como no caso de trabalhadores portadores de doenças ocupacionais, onde o prazo pode ser contado de forma diferente. Além disso, para algumas verbas trabalhistas, como as diferenças de FGTS, o prazo pode ser contado de maneira distinta. Um advogado trabalhista especializado poderá analisar o caso concreto e indicar o prazo correto para propositura da ação, evitando a perda do direito por prescrição. A assessoria de um <a href="https://advogadodetransito.alboompro.com/advogado-trabalhista-em-extrema-mg" target="_blank">Advogado Trabalhista em Extrema MG</a> ou de outras localidades pode ser fundamental para garantir que seus direitos sejam preservados dentro dos prazos legais.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">2. Quais documentos são necessários para dar entrada no INSS?</div>
+                <div class="faq-answer">
+                    <p>Os documentos necessários para dar entrada em um benefício junto ao INSS variam conforme o tipo de benefício solicitado, mas em geral incluem: documentos de identificação pessoal (RG, CPF, certidão de nascimento ou casamento), carteira de trabalho e previdência social, comprovante de residência, além de documentos específicos conforme o benefício. Para auxílio-doença, por exemplo, são necessários relatórios e exames médicos que comprovem a incapacidade; para aposentadoria por tempo de contribuição, são necessíveis os comprovantes de recolhimento; para salário-maternidade, a certidão de nascimento da criança ou termo de guarda.</p>
+                    
+                    <p>É importante destacar que a falta de documentação adequada é uma das principais causas de indeferimento de benefícios pelo INSS. Por isso, recomenda-se buscar orientação prévia de um especialista em direito previdenciário para verificar a documentação necessária para cada caso específico. Em muitos casos, pode ser necessário complementar a documentação básica com outros comprovantes, como contracheques, declarações de empresas onde trabalhou, entre outros. A assessoria de um profissional especializado pode agilizar o processo e aumentar as chances de concessão do benefício.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">3. O que fazer quando o empregador não paga as verbas rescisórias?</div>
+                <div class="faq-answer">
+                    <p>Quando o empregador não paga as verbas rescisórias no prazo legal (que é de até 10 dias contados da data da rescisão), o trabalhador tem algumas opções. A primeira delas é procurar o sindicato da categoria para tentar uma solução extrajudicial. Caso essa alternativa não funcione, o próximo passo é procurar a Delegacia Regional do Trabalho para formalizar uma reclamação trabalhista. Se ainda assim o empregador persistir em não pagar, a medida mais eficaz é procurar um advogado especializado em direito trabalhista para ingressar com uma ação judicial.</p>
+                    
+                    <p>Na ação judicial, o trabalhador poderá pleitear não apenas o pagamento das verbas rescisórias em atraso, mas também multas por atraso no pagamento, correção monetária e, em alguns casos, indenização por danos morais. É importante reunir toda a documentação relacionada ao contrato de trabalho e à rescisão, como carteira de trabalho, contracheques, comprovantes de depósito de salários, comunicação de rescisão, entre outros. Um <a href="https://advogadotrabalhistabr.app.br/advogado-trabalhista-em-poa-sp/" target="_blank">Advogado Trabalhista em Poá SP</a> ou de outras localidades poderá orientar sobre os procedimentos mais adequados para cada caso específico.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">4. Quais são os requisitos para a aposentadoria por invalidez?</div>
+                <div class="faq-answer">
+                    <p>A aposentadoria por invalidez, atualmente chamada de aposentadoria por incapacidade permanente, é devida ao segurado que for considerado permanentemente incapaz para o trabalho e que não possa ser reabilitado em outra profissão. Os requisitos para concessão deste benefício são: qualidade de segurado (estar na condição de contribuinte ou período de graça), carência de 12 meses de contribuição (com algumas exceções) e incapacidade permanente comprovada por perícia médica do INSS. É importante destacar que a incapacidade não pode ser decorrente de doença ou lesão preexistente à filiação ao RGPS, salvo quando a agravamento da condição preexistente for relacionada ao trabalho.</p>
+                    
+                    <p>A perícia médica do INSS é fundamental para a concessão deste benefício, pois é o perito médico who irá determinar se a incapacidade é realmente permanente e se impossibilita o exercício de qualquer trabalho. Em caso de indeferimento, o segurado pode recorrer administrativamente e, se necessário, judicialmente. Por isso, é importante contar com assessoria jurídica especializada desde o início do processo, para preparar adequadamente a documentação médica e aumentar as chances de concessão do benefício. A reforma da previdência de 2019 manteve esta modalidade de aposentadoria, mas com algumas alterações em suas regras.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">5. Como funciona a estabilidade provisória da gestante?</div>
+                <div class="faq-answer">
+                    <p>A estabilidade provisória da gestante é um direito constitucional que garante à trabalhadora grávida a manutenção do emprego desde a confirmação da gravidez até cinco meses após o parto. Esta estabilidade visa proteger a gestante de demissão arbitrária durante um período de especial vulnerabilidade. É importante destacar que a estabilidade não se confunde com o período de licença-maternidade, que é de 120 dias, podendo ser estendido em algumas situações. A estabilidade é automática a partir da confirmação da gravidez, não sendo necessário comunicar imediatamente o empregador, embora seja recomendável fazê-lo para evitar conflitos.</p>
+                    
+                    <p>Caso a empregada seja demitida durante o período de estabilidade, a demissão é considerada nula, e ela tem direito à reintegração ao emprego ou, alternativamente, ao pagamento de todos os salários correspondentes ao período de estabilidade que restaria. É importante reunir provas da gravidez e da demissão, como atestados médicos, exames, carta de demissão, entre outros. Em caso de dúvidas sobre este direito, é recomendável buscar orientação de um advogado trabalhista especializado, que poderá orientar sobre os procedimentos para garantir a manutenção do emprego ou a indenização cabível em caso de demissão indevida.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">6. O que é adicional de insalubridade e quem tem direito?</div>
+                <div class="faq-answer">
+                    <p>O adicional de insalubridade é um direito garantido pela CLT aos trabalhadores que exercem suas atividades em condições insalubres, ou seja, em ambientes que exponham o empregado a agentes nocivos à saúde acima dos limites de tolerância estabelecidos pela legislação. Estes agentes podem ser físicos (ruído, calor, radiações), químicos (poeiras, fumos, vapores) ou biológicos (vírus, bactérias, fungos). O valor do adicional varia conforme o grau de insalubridade: 40% do salário mínimo para grau máximo, 20% para grau médio e 10% para grau mínimo. É importante destacar que o adicional é calculado sobre o salário mínimo, não sobre o salário do trabalhador.</p>
+                    
+                    <p>Para ter direito ao adicional, é necessário que as condições insalubres sejam comprovadas através de laudo técnico de perito habilitado, normalmente um engenheiro do trabalho ou médico do trabalho. A existência de insalubridade pode ser reconhecida através de convenção coletiva, acordo coletivo, decisão administrativa ou sentença judicial. Caso o empregador não pague espontaneamente o adicional, o trabalhador pode buscar seus direitos judicialmente. Um advogado trabalhista especializado poderá orientar sobre a documentação necessária e as chances de sucesso em uma eventual ação judicial para cobrança deste direito.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">7. Como funciona o saque do FGTS em caso de demissão sem justa causa?</div>
+                <div class="faq-answer">
+                    <p>Em caso de demissão sem justa causa, o trabalhador tem direito ao saque do saldo de todas as contas vinculadas ao FGTS (Fundo de Garantia do Tempo de Serviço) abertas em seu nome, além da multa rescisória de 40% sobre o valor total depositado. Este saque pode ser realizado em qualquer agência da Caixa Econômica Federal, mediante apresentação de documento de identificação com foto e carteira de trabalho. É importante destacar que o saque do FGTS em caso de demissão sem justa causa é um direito do trabalhador, independentemente de ter ou não outro emprego.</p>
+                    
+                    <p>Além do saque por demissão sem justa causa, existem outras situações que permitem o saque do FGTS, como aposentadoria, compra da casa própria, doenças graves como câncer ou AIDS, entre outras. É importante verificar regularmente se os depósitos estão sendo feitos corretamente pelo empregador, pois a não realização dos depósitos caracteriza violação de direito trabalhista. Em caso de dificuldades para realizar o saque ou de constatação de que não foram feitos todos os depósitos devidos, é recomendável buscar orientação de um advogado trabalhista especializado, que poderá orientar sobre os procedimentos para regularizar a situação.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">8. Quais são os direitos do trabalhador em caso de acidente de trabalho?</div>
+                <div class="faq-answer">
+                    <p>Em caso de acidente de trabalho, o trabalhador tem diversos direitos garantidos por lei, tanto na esfera trabalhista quanto na previdenciária. Na esfera trabalhista, destacam-se: estabilidade provisória de 12 meses após o retorno ao trabalho, garantia de emprego durante o período de afastamento, manutenção do contrato de trabalho durante o afastamento e, em alguns casos, indenização por danos morais e materiais, especialmente se ficar comprovada negligência por parte do empregador. Na esfera previdenciária, o trabalhador tem direito a auxílio-doença acidentário (com valor igual ao salário-benefício, mas com estabilidade mais ampla) e, em caso de sequela permanente, auxílio-acidente.</p>
+                    
+                    <p>É fundamental que o acidente seja comunicado imediatamente ao empregador, que tem a obrigação de emitir a Comunicação de Acidente de Trabalho (CAT) em até um dia útil após o ocorrido. O trabalhador deve buscar atendimento médico imediatamente e guardar todos os documentos relacionados ao acidente e ao tratamento. Em caso de sequelas permanentes, pode haver direito a indenização por danos estéticos e morais. Um advogado trabalhista especializado poderá orientar sobre todos os direitos envolvidos e as medidas cabíveis em cada caso específico, inclusive a possibilidade de ação judicial para reparação de danos.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">9. Como funciona a pensão por morte e quem tem direito?</div>
+                <div class="faq-answer">
+                    <p>A pensão por morte é um benefício previdenciário pago aos dependentes do segurado falecido, desde que preenchidos os requisitos legais. Têm direito à pensão por morte os dependentes enquadrados em uma das três classes estabelecidas por lei: classe 1 - cônjuge, companheiro e filhos não emancipados menores de 21 anos ou inválidos; classe 2 - pais; classe 3 - irmãos não emancipados menores de 21 anos ou inválidos. A existência de dependentes de classe anterior exclui os de classe posterior do direito ao benefício. O valor da pensão corresponde a 100% do valor da aposentadoria que o falecido recebia ou teria direito a receber, sendo rateado entre todos os dependentes habilitados.</p>
+                    
+                    <p>Para concessão da pensão por morte, é necessário que o falecido tivessa qualidade de segurado na data do óbito e que tenha cumprido a carência de 18 contribuições mensais (com algumas exceções). O benefício é vitalício para o cônjuge ou companheiro, desde que não contraia novo casamento ou união estável, e temporário para os demais dependentes, até que completem a idade limite ou se emancipem. Em caso de indeferimento do benefício ou de discordância com o valor estabelecido, os dependentes podem recorrer administrativamente e, se necessário, judicialmente. A assessoria de um especialista em direito previdenciário é fundamental para garantir o reconhecimento deste direito.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">10. O que fazer em caso de assédio moral no trabalho?</div>
+                <div class="faq-answer">
+                    <p>Em caso de assédio moral no trabalho, a primeira medida a ser tomada é documentar todas as situações constrangedoras, guardando e-mails, mensagens, gravações (desde que obtidas de forma lícita) e anotando datas, horários, locais e testemunhas dos fatos. É recomendável comunicar formalmente a situação ao empregador, por escrito, solicitando a cessação imediata das condutas assediosas. Caso a situação persista, o próximo passo é procurar o sindicato da categoria ou a Delegacia Regional do Trabalho para formalizar uma reclamação. Se essas medidas não surtirem efeito, a alternativa é procurar um advogado trabalhista para ingressar com ação judicial.</p>
+                    
+                    <p>Na ação judicial, o trabalhador pode pleitear a cessação das condutas assediosas, indenização por danos morais e, em casos extremos, a rescisão indireta do contrato de trabalho (quando o assédio torna o ambiente de trabalho insuportável). É importante destacar que o assédio moral caracteriza-se por condutas repetitivas e prolongadas que humilham e constrangem o trabalhador, afetando sua dignidade e saúde mental. A comprovação do assédio pode ser complexa, por isso a importância da documentação prévia. Um <a href="https://advogadotrabalhistabr.app.br/advogado-trabalhista-em-suzano-sp/" target="_blank">Advogado Trabalhista em Suzano</a> ou de outras localidades poderá orientar sobre as melhores estratégias para comprovar o assédio e buscar a reparação dos danos sofridos.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="contato">
+            <h2>Entre em Contato</h2>
+            <div class="content-block">
+                <p>Se você precisa de orientação jurídica especializada em direito trabalhista ou previdenciário, não hesite em entrar em contato. Nossa equipe de advogados especializados está preparada para analisar seu caso e indicar a melhor estratégia para proteger seus direitos.</p>
+                
+                <p>Oferecemos atendimento personalizado em São Paulo e região, com agendamento de consultas presenciais ou online, conforme a conveniência do cliente. Entre em contato conosco para agendar uma consulta e esclarecer todas as suas dúvidas sobre seus direitos trabalhistas e previdenciários.</p>
+                
+                <p>Lembre-se: o conhecimento adequado de seus direitos é o primeiro passo para garantir uma relação de trabalho justa e o acesso aos benefícios previdenciários aos quais você tem direito.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <a href="https://advogadotrabalhistabr.app.br/" target="_blank">Advogado Trabalhista em São Paulo</a>
+                <a href="https://advogadotrabalhistabr.app.br/advogado-trabalhista-em-campinas-sp/" target="_blank">Advogado Trabalhista em Campinas SP</a>
+                <a href="https://advogadotrabalhistabr.app.br/advogado-trabalhista-no-abc-sp/" target="_blank">Advogado Trabalhista no ABC - SP</a>
+                <a href="https://www.fernandocoutinho.com/" target="_blank">Agência de SEO em SP</a>
+                <a href="https://advogadotrabalhistabr.app.br/advogado-trabalhista-na-zona-leste-sp/" target="_blank">Advogado Trabalhista na Zona Leste SP</a>
+                <a href="https://advogadotrabalhistabr.app.br/advogado-trabalhista-em-indaiatuba-sp/" target="_blank">Advogado Trabalhista em Indaiatuba</a>
+                <a href="https://advogadotrabalhistabr.app.br/advogado-trabalhista-em-suzano-sp/" target="_blank">Advogado Trabalhista em Suzano SP</a>
+                <a href="https://advogadotrabalhistabr.app.br/advogado-trabalhista-em-ferraz-de-vasconcelos-sp/" target="_blank">Advogado Trabalhista em Ferraz de Vasconcelos</a>
+                <a href="https://advogadotrabalhistabr.app.br/advogado-trabalhista-em-itaquaquecetuba-sp/" target="_blank">Advogado Trabalhista em Itaquaquecetuba</a>
+                <a href="https://advocaciaschettini.com.br/fgts-nao-depositado-direitos-trabalhador/" target="_blank">FGTS Não Depositado</a>
+                <a href="https://advogadodetransito.alboompro.com/advogado-trabalhista-em-extrema-mg" target="_blank">Advogado Trabalhista em Extrema MG</a>
+                <a href="https://advogadotrabalhistabr.app.br/advogado-trabalhista-em-poa-sp/" target="_blank">Advogado Trabalhista em Poá SP</a>
+            </div>
+            <p>&copy; 2023 Advocacia Trabalhista - Todos os direitos reservados</p>
+        </div>
+    </footer>
+
+    <script>
+        // Menu mobile
+        document.querySelector('.mobile-menu').addEventListener('click', function() {
+            document.querySelector('nav ul').classList.toggle('show');
+        });
+    </script>
+</body>
+</html>
